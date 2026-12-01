@@ -291,7 +291,7 @@
             "name": "Mohammedan",
             "logo": "https://static.flashscore.com/res/image/data/dAnAbpCN-bPvqjH89.png"
         },
-        "kickoff_time": "08:30"
+        "kickoff_time": "40"
     },
     {
         "id": "Bashundara Kings-Arambagh",
@@ -305,7 +305,7 @@
             "name": "Arambagh",
             "logo": "https://static.flashscore.com/res/image/data/67Xwzv7k-WpXbwYbD.png"
         },
-        "kickoff_time": "08:30"
+        "kickoff_time": "39"
     },
     {
         "id": "PWD Sports Club-Dhaka Wanderers",
@@ -319,7 +319,7 @@
             "name": "Dhaka Wanderers",
             "logo": "https://static.flashscore.com/res/image/data/hnpAsnVH-nJElEmkS.png"
         },
-        "kickoff_time": "08:30"
+        "kickoff_time": "37"
     },
     {
         "id": "Real Oruro-Academia del Balompie",
@@ -2156,20 +2156,6 @@
         "kickoff_time": "13:00"
     },
     {
-        "id": "Alfalah Atbra-Al Rabita Alsaleem",
-        "league": "SUDAN - Premier League",
-        "sport": "soccer",
-        "team1": {
-            "name": "Alfalah Atbra",
-            "logo": "https://static.flashscore.com/res/image/data/00gs7KjC-YsgiGSn5.png"
-        },
-        "team2": {
-            "name": "Al Rabita Alsaleem",
-            "logo": "https://static.flashscore.com/res/image/data/YFtsQc6k-tWC4QGug.png"
-        },
-        "kickoff_time": "13:00"
-    },
-    {
         "id": "Dabrosa Halfa-Al Taqadom",
         "league": "SUDAN - Premier League",
         "sport": "soccer",
@@ -2181,7 +2167,21 @@
             "name": "Al Taqadom",
             "logo": "https://static.flashscore.com/res/image/data/IyOBfVoe-65hQ42x6.png"
         },
-        "kickoff_time": "13:00"
+        "kickoff_time": "13:30"
+    },
+    {
+        "id": "Alfalah Atbra-Al Rabita Alsaleem",
+        "league": "SUDAN - Premier League",
+        "sport": "soccer",
+        "team1": {
+            "name": "Alfalah Atbra",
+            "logo": "https://static.flashscore.com/res/image/data/00gs7KjC-YsgiGSn5.png"
+        },
+        "team2": {
+            "name": "Al Rabita Alsaleem",
+            "logo": "https://static.flashscore.com/res/image/data/YFtsQc6k-tWC4QGug.png"
+        },
+        "kickoff_time": "16:00"
     },
     {
         "id": "Bruhl-Aarau",
@@ -2475,7 +2475,7 @@
             "name": "Malawi W",
             "logo": "https://static.flashscore.com/res/image/data/txX3mr96-bmJnrEKR.png"
         },
-        "kickoff_time": "33"
+        "kickoff_time": ""
     },
     {
         "id": "Kyrgyzstan U20 W-Russia U17 W",
@@ -2660,6 +2660,20 @@
         "kickoff_time": "16:00"
     },
     {
+        "id": "Morocco W-Venezuela W",
+        "league": "WORLD - Friendly International Women",
+        "sport": "soccer",
+        "team1": {
+            "name": "Morocco W",
+            "logo": "https://static.flashscore.com/res/image/data/jHxgdc6k-CEPH9Bbd.png"
+        },
+        "team2": {
+            "name": "Venezuela W",
+            "logo": "https://static.flashscore.com/res/image/data/t46ZI6jC-jclZerLL.png"
+        },
+        "kickoff_time": "18:30"
+    },
+    {
         "id": "Suriname W-Utrecht II W",
         "league": "WORLD - Friendly International Women",
         "sport": "soccer",
@@ -2672,20 +2686,6 @@
             "logo": "https://static.flashscore.com/res/image/data/OdskE8Sq-QN6qsMjk.png"
         },
         "kickoff_time": "19:00"
-    },
-    {
-        "id": "Morocco W-Venezuela W",
-        "league": "WORLD - Friendly International Women",
-        "sport": "soccer",
-        "team1": {
-            "name": "Morocco W",
-            "logo": "https://static.flashscore.com/res/image/data/jHxgdc6k-CEPH9Bbd.png"
-        },
-        "team2": {
-            "name": "Venezuela W",
-            "logo": "https://static.flashscore.com/res/image/data/t46ZI6jC-jclZerLL.png"
-        },
-        "kickoff_time": "19:30"
     },
     {
         "id": "Colombia-USA",
@@ -3161,7 +3161,7 @@
             "name": "Townsville W",
             "logo": "https://static.flashscore.com/res/image/data/6mBLE8T0-OpaEhy6H.png"
         },
-        "kickoff_time": "08:00"
+        "kickoff_time": ""
     },
     {
         "id": "Horizont Minsk 2 W-Minsk W",
