@@ -11,7 +11,7 @@
             "name": "PSG",
             "logo": "https://static.flashscore.com/res/image/data/fJgGn26k-A7UDDuOO.png"
         },
-        "kickoff_time": "19:45"
+        "kickoff_time": ""
     },
     {
         "id": "Bayern Munich-Paderborn",
@@ -25,7 +25,7 @@
             "name": "Paderborn",
             "logo": "https://static.flashscore.com/res/image/data/6ufhxjSq-Qmnf8wEL.png"
         },
-        "kickoff_time": "19:30"
+        "kickoff_time": ""
     },
     {
         "id": "Bologna-AS Roma",
@@ -39,7 +39,7 @@
             "name": "AS Roma",
             "logo": "https://static.flashscore.com/res/image/data/j31Z1pne-GtNb9h2q.png"
         },
-        "kickoff_time": "19:45"
+        "kickoff_time": ""
     },
     {
         "id": "Telstar-Groningen",
@@ -53,7 +53,7 @@
             "name": "Groningen",
             "logo": "https://static.flashscore.com/res/image/data/AJOIh8jT-Mm3KkBrA.png"
         },
-        "kickoff_time": "19:00"
+        "kickoff_time": ""
     },
     {
         "id": "Alaves-Espanyol",
@@ -67,7 +67,7 @@
             "name": "Espanyol",
             "logo": "https://static.flashscore.com/res/image/data/QeCoIpXH-Msjm1Bq4.png"
         },
-        "kickoff_time": "20:00"
+        "kickoff_time": ""
     },
     {
         "id": "Besiktas-Panathinaikos",
@@ -81,7 +81,7 @@
             "name": "Panathinaikos",
             "logo": "https://static.flashscore.com/res/image/data/42RuzvU0-0vzI4JeD.png"
         },
-        "kickoff_time": "17:00"
+        "kickoff_time": ""
     },
     {
         "id": "Zalgiris Kaunas-Dubai",
@@ -95,7 +95,7 @@
             "name": "Dubai",
             "logo": "https://static.flashscore.com/res/image/data/tQaiVdWH-8UKNAPGH.png"
         },
-        "kickoff_time": "18:00"
+        "kickoff_time": ""
     },
     {
         "id": "Olympiacos-Lyon-Villeurbanne",
@@ -109,7 +109,7 @@
             "name": "Lyon-Villeurbanne",
             "logo": "https://static.flashscore.com/res/image/data/SMBsIySq-dE1HHY1q.png"
         },
-        "kickoff_time": "19:15"
+        "kickoff_time": ""
     },
     {
         "id": "Miami Heat-Washington Wizards",
@@ -546,20 +546,6 @@
         "kickoff_time": ""
     },
     {
-        "id": "Tennessee State-Grambling St.",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Tennessee State",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Grambling St.",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
         "id": "Bryant University-Brown",
         "league": "USA - NCAA",
         "sport": "basketball",
@@ -583,6 +569,20 @@
         },
         "team2": {
             "name": "Columbia",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Tennessee State-Grambling St.",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Tennessee State",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Grambling St.",
             "logo": ""
         },
         "kickoff_time": ""
