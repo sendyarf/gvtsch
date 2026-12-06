@@ -11,7 +11,7 @@
             "name": "Fulham",
             "logo": "https://static.flashscore.com/res/image/data/fkbYUWme-ImMEe0UF.png"
         },
-        "kickoff_time": "14:00"
+        "kickoff_time": "14"
     },
     {
         "id": "Newcastle-Sunderland",
@@ -25,7 +25,7 @@
             "name": "Sunderland",
             "logo": "https://static.flashscore.com/res/image/data/rPPdotBN-0d34NJCO.png"
         },
-        "kickoff_time": "14:00"
+        "kickoff_time": "14"
     },
     {
         "id": "Tottenham-Arsenal",
@@ -53,7 +53,7 @@
             "name": "Lyon",
             "logo": "https://static.flashscore.com/res/image/data/bkuX6RS0-GU4hlIMk.png"
         },
-        "kickoff_time": "14:00"
+        "kickoff_time": "14"
     },
     {
         "id": "Rennes-Brest",
@@ -151,7 +151,7 @@
             "name": "Verona",
             "logo": "https://static.flashscore.com/res/image/data/OblAVm6k-EwKl3NGk.png"
         },
-        "kickoff_time": "11:00"
+        "kickoff_time": ""
     },
     {
         "id": "Cantu-Varese",
@@ -1400,6 +1400,62 @@
         "kickoff_time": ""
     },
     {
+        "id": "Tunisia 3x3-Egypt 3x3",
+        "league": "AFRICA - Africa Cup 3x3 - Play Offs",
+        "sport": "basketball",
+        "team1": {
+            "name": "Tunisia 3x3",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Egypt 3x3",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Madagascar 3x3-Kenya 3x3",
+        "league": "AFRICA - Africa Cup 3x3 - Play Offs",
+        "sport": "basketball",
+        "team1": {
+            "name": "Madagascar 3x3",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Kenya 3x3",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Tunisia 3x3-Kenya 3x3",
+        "league": "AFRICA - Africa Cup 3x3 - Play Offs",
+        "sport": "basketball",
+        "team1": {
+            "name": "Tunisia 3x3",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Kenya 3x3",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Egypt 3x3-Madagascar 3x3",
+        "league": "AFRICA - Africa Cup 3x3 - Play Offs",
+        "sport": "basketball",
+        "team1": {
+            "name": "Egypt 3x3",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Madagascar 3x3",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
         "id": "Benin 3x3 W-Algeria 3x3 W",
         "league": "AFRICA - Africa Cup 3x3 Women - Play Offs",
         "sport": "basketball",
@@ -1456,6 +1512,62 @@
         "kickoff_time": ""
     },
     {
+        "id": "Algeria 3x3 W-Mali 3x3 W",
+        "league": "AFRICA - Africa Cup 3x3 Women - Play Offs",
+        "sport": "basketball",
+        "team1": {
+            "name": "Algeria 3x3 W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Mali 3x3 W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Uganda 3x3 W-Madagascar 3x3 W",
+        "league": "AFRICA - Africa Cup 3x3 Women - Play Offs",
+        "sport": "basketball",
+        "team1": {
+            "name": "Uganda 3x3 W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Madagascar 3x3 W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Algeria 3x3 W-Uganda 3x3 W",
+        "league": "AFRICA - Africa Cup 3x3 Women - Play Offs",
+        "sport": "basketball",
+        "team1": {
+            "name": "Algeria 3x3 W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Uganda 3x3 W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Mali 3x3 W-Madagascar 3x3 W",
+        "league": "AFRICA - Africa Cup 3x3 Women - Play Offs",
+        "sport": "basketball",
+        "team1": {
+            "name": "Mali 3x3 W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Madagascar 3x3 W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
         "id": "Apolonia Fier-Beselidhja",
         "league": "ALBANIA - Superliga",
         "sport": "basketball",
@@ -1465,20 +1577,6 @@
         },
         "team2": {
             "name": "Beselidhja",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Quilmes W-El Bigua W",
-        "league": "ARGENTINA - Liga Femenina Women - Apertura",
-        "sport": "basketball",
-        "team1": {
-            "name": "Quilmes W",
-            "logo": ""
-        },
-        "team2": {
-            "name": "El Bigua W",
             "logo": ""
         },
         "kickoff_time": ""
