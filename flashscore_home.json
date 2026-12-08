@@ -137,7 +137,7 @@
             "name": "Balkan",
             "logo": "https://static.flashscore.com/res/image/data/4Eiud77k-pr2Zisqr.png"
         },
-        "kickoff_time": "16:00"
+        "kickoff_time": ""
     },
     {
         "id": "Siauliai-Frankfurt",
@@ -938,20 +938,6 @@
         "kickoff_time": ""
     },
     {
-        "id": "Anorthosis-Apoel BC",
-        "league": "CYPRUS - Division A",
-        "sport": "basketball",
-        "team1": {
-            "name": "Anorthosis",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Apoel BC",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
         "id": "Liberecko-CZ.ACADEMY",
         "league": "CZECH REPUBLIC - 1. Liga",
         "sport": "basketball",
@@ -1400,15 +1386,15 @@
         "kickoff_time": ""
     },
     {
-        "id": "Hoops-NSA",
+        "id": "NSA-Hoops",
         "league": "LEBANON - Division 1",
         "sport": "basketball",
         "team1": {
-            "name": "Hoops",
+            "name": "NSA",
             "logo": ""
         },
         "team2": {
-            "name": "NSA",
+            "name": "Hoops",
             "logo": ""
         },
         "kickoff_time": ""
@@ -1983,6 +1969,20 @@
         },
         "team2": {
             "name": "Colgate W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Arizona State W-UTRGV W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Arizona State W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "UTRGV W",
             "logo": ""
         },
         "kickoff_time": ""
