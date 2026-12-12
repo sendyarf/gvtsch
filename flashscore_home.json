@@ -11,7 +11,7 @@
             "name": "Brentford",
             "logo": "https://static.flashscore.com/res/image/data/SjSCLv86-r9Mudk7j.png"
         },
-        "kickoff_time": "15:00"
+        "kickoff_time": ""
     },
     {
         "id": "Ipswich-Newcastle",
@@ -25,7 +25,7 @@
             "name": "Newcastle",
             "logo": "https://static.flashscore.com/res/image/data/CQBVI5WH-2yb2tbAr.png"
         },
-        "kickoff_time": "15:00"
+        "kickoff_time": ""
     },
     {
         "id": "Liverpool-Leeds",
@@ -39,7 +39,7 @@
             "name": "Leeds",
             "logo": "https://static.flashscore.com/res/image/data/lvs4WW5k-MTp25XgE.png"
         },
-        "kickoff_time": "15:00"
+        "kickoff_time": ""
     },
     {
         "id": "Manchester City-Chelsea",
@@ -53,7 +53,7 @@
             "name": "Chelsea",
             "logo": "https://static.flashscore.com/res/image/data/lMxEQ8me-vcRg8e0j.png"
         },
-        "kickoff_time": "17:30"
+        "kickoff_time": ""
     },
     {
         "id": "PSG-Paris FC",
@@ -67,7 +67,7 @@
             "name": "Paris FC",
             "logo": "https://static.flashscore.com/res/image/data/S85qoCiT-AelKXger.png"
         },
-        "kickoff_time": "16:15"
+        "kickoff_time": ""
     },
     {
         "id": "Angers-Strasbourg",
@@ -81,7 +81,7 @@
             "name": "Strasbourg",
             "logo": "https://static.flashscore.com/res/image/data/2XOhzSQq-lAc5wKNp.png"
         },
-        "kickoff_time": "19:45"
+        "kickoff_time": "44"
     },
     {
         "id": "Brest-Troyes",
@@ -95,7 +95,7 @@
             "name": "Troyes",
             "logo": "https://static.flashscore.com/res/image/data/nySLfpiC-McvX4bye.png"
         },
-        "kickoff_time": "19:45"
+        "kickoff_time": "43"
     },
     {
         "id": "Le Havre-Le Mans",
@@ -109,7 +109,7 @@
             "name": "Le Mans",
             "logo": "https://static.flashscore.com/res/image/data/Gn28qiBN-6eLumV4t.png"
         },
-        "kickoff_time": "19:45"
+        "kickoff_time": "43"
     },
     {
         "id": "Nice-Lens",
@@ -123,7 +123,7 @@
             "name": "Lens",
             "logo": "https://static.flashscore.com/res/image/data/tAec9KQq-rTEFAmVL.png"
         },
-        "kickoff_time": "19:45"
+        "kickoff_time": "45"
     },
     {
         "id": "Cholet-JL Bourg",
@@ -137,7 +137,7 @@
             "name": "JL Bourg",
             "logo": "https://static.flashscore.com/res/image/data/ziRGH8lC-ANbmnkLU.png"
         },
-        "kickoff_time": "17:00"
+        "kickoff_time": ""
     },
     {
         "id": "Strasbourg-Gravelines-Dunkerque",
@@ -151,7 +151,7 @@
             "name": "Gravelines-Dunkerque",
             "logo": "https://static.flashscore.com/res/image/data/zaq1DqCN-YXu7ueVa.png"
         },
-        "kickoff_time": "17:00"
+        "kickoff_time": ""
     },
     {
         "id": "Chalon/Saone-Le Mans",
@@ -165,7 +165,7 @@
             "name": "Le Mans",
             "logo": "https://static.flashscore.com/res/image/data/rXS3kyhT-hn00Zs8b.png"
         },
-        "kickoff_time": "17:30"
+        "kickoff_time": ""
     },
     {
         "id": "Nancy-Saint Quentin",
@@ -179,7 +179,7 @@
             "name": "Saint Quentin",
             "logo": "https://static.flashscore.com/res/image/data/bLGTjcQq-OtwSfvVa.png"
         },
-        "kickoff_time": "17:30"
+        "kickoff_time": ""
     },
     {
         "id": "Nanterre-Limoges",
@@ -193,7 +193,7 @@
             "name": "Limoges",
             "logo": "https://static.flashscore.com/res/image/data/AHyrd6oe-E5pvAYn7.png"
         },
-        "kickoff_time": "19:30"
+        "kickoff_time": ""
     },
     {
         "id": "Trento-Tortona",
@@ -207,7 +207,7 @@
             "name": "Tortona",
             "logo": "https://static.flashscore.com/res/image/data/EyoUYyiC-E5AosoTR.png"
         },
-        "kickoff_time": "19:00"
+        "kickoff_time": ""
     },
     {
         "id": "BC Roma-Basket Napoli",
@@ -221,7 +221,7 @@
             "name": "Basket Napoli",
             "logo": "https://static.flashscore.com/res/image/data/EHvpWllC-4xWFMljF.png"
         },
-        "kickoff_time": "19:30"
+        "kickoff_time": ""
     },
     {
         "id": "Verona-Cantu",
@@ -235,7 +235,7 @@
             "name": "Cantu",
             "logo": "https://static.flashscore.com/res/image/data/4066OHPq-jsCrcMh9.png"
         },
-        "kickoff_time": "19:30"
+        "kickoff_time": ""
     },
     {
         "id": "Scafati-Venezia",
@@ -602,15 +602,15 @@
         "kickoff_time": ""
     },
     {
-        "id": "Wisconsin-Villanova",
+        "id": "Villanova-Wisconsin",
         "league": "USA - NCAA",
         "sport": "basketball",
         "team1": {
-            "name": "Wisconsin",
+            "name": "Villanova",
             "logo": ""
         },
         "team2": {
-            "name": "Villanova",
+            "name": "Wisconsin",
             "logo": ""
         },
         "kickoff_time": ""
@@ -2912,20 +2912,6 @@
         "kickoff_time": ""
     },
     {
-        "id": "Chalon/Saone U21-Le Mans U21",
-        "league": "FRANCE - Espoirs U21",
-        "sport": "basketball",
-        "team1": {
-            "name": "Chalon/Saone U21",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Le Mans U21",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
         "id": "Nancy U21-Saint Quentin U21",
         "league": "FRANCE - Espoirs U21",
         "sport": "basketball",
@@ -2935,6 +2921,20 @@
         },
         "team2": {
             "name": "Saint Quentin U21",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Chalon/Saone U21-Le Mans U21",
+        "league": "FRANCE - Espoirs U21",
+        "sport": "basketball",
+        "team1": {
+            "name": "Chalon/Saone U21",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Le Mans U21",
             "logo": ""
         },
         "kickoff_time": ""
@@ -2991,34 +2991,6 @@
         },
         "team2": {
             "name": "Landes W",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Angers W-Landerneau Bretagne W",
-        "league": "FRANCE - LFB Women",
-        "sport": "basketball",
-        "team1": {
-            "name": "Angers W",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Landerneau Bretagne W",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Bourges W-Lattes Montpellier W",
-        "league": "FRANCE - LFB Women",
-        "sport": "basketball",
-        "team1": {
-            "name": "Bourges W",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Lattes Montpellier W",
             "logo": ""
         },
         "kickoff_time": ""
@@ -5880,20 +5852,6 @@
         "kickoff_time": ""
     },
     {
-        "id": "Fribourg Olympic-Sdent BBC Nyon",
-        "league": "SWITZERLAND - SB League",
-        "sport": "basketball",
-        "team1": {
-            "name": "Fribourg Olympic",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Sdent BBC Nyon",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
         "id": "Geneva Lions-Regio Basel",
         "league": "SWITZERLAND - SB League",
         "sport": "basketball",
@@ -5903,6 +5861,20 @@
         },
         "team2": {
             "name": "Regio Basel",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Fribourg Olympic-Sdent BBC Nyon",
+        "league": "SWITZERLAND - SB League",
+        "sport": "basketball",
+        "team1": {
+            "name": "Fribourg Olympic",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Sdent BBC Nyon",
             "logo": ""
         },
         "kickoff_time": ""
@@ -7336,6 +7308,20 @@
         "kickoff_time": ""
     },
     {
+        "id": "Liman 3x3-Toronto 3x3",
+        "league": "WORLD - World Tour Final 3x3",
+        "sport": "basketball",
+        "team1": {
+            "name": "Liman 3x3",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Toronto 3x3",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
         "id": "Amsterdam 3x3-Cibona 3x3",
         "league": "WORLD - World Tour Final 3x3",
         "sport": "basketball",
@@ -7429,6 +7415,20 @@
         },
         "team2": {
             "name": "Ulaanbaatar 3x3",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Miami 3x3-Toronto 3x3",
+        "league": "WORLD - World Tour Final 3x3",
+        "sport": "basketball",
+        "team1": {
+            "name": "Miami 3x3",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Toronto 3x3",
             "logo": ""
         },
         "kickoff_time": ""
