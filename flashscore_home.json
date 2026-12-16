@@ -602,20 +602,6 @@
         "kickoff_time": ""
     },
     {
-        "id": "Auburn-Middle Tenn. St.",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Auburn",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Middle Tenn. St.",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
         "id": "Creighton-Mount St. Mary's",
         "league": "USA - NCAA",
         "sport": "basketball",
@@ -653,6 +639,20 @@
         },
         "team2": {
             "name": "Morgan State",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Middle Tenn. St.-Auburn",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Middle Tenn. St.",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Auburn",
             "logo": ""
         },
         "kickoff_time": ""
@@ -994,20 +994,6 @@
         "kickoff_time": ""
     },
     {
-        "id": "Ferro-Obera TC",
-        "league": "ARGENTINA - Liga A",
-        "sport": "basketball",
-        "team1": {
-            "name": "Ferro",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Obera TC",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
         "id": "Boca W-Union Florida W",
         "league": "ARGENTINA - Liga Femenina Women - Apertura - Quadrangular",
         "sport": "basketball",
@@ -1101,34 +1087,6 @@
         },
         "team2": {
             "name": "La Salle CBBA",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Botafogo-Paulistano",
-        "league": "BRAZIL - NBB",
-        "sport": "basketball",
-        "team1": {
-            "name": "Botafogo",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Paulistano",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Flamengo-Corinthians Paulista",
-        "league": "BRAZIL - NBB",
-        "sport": "basketball",
-        "team1": {
-            "name": "Flamengo",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Corinthians Paulista",
             "logo": ""
         },
         "kickoff_time": ""
