@@ -1,700 +1,994 @@
 [
     {
-        "id": "USM Alger-ASO Chlef",
-        "league": "ALGERIA - Ligue 1",
+        "id": "Ho Chi Minh-Kuching City FC",
+        "league": "ASIA - ASEAN Club Championship",
         "sport": "soccer",
         "team1": {
-            "name": "USM Alger",
-            "logo": "https://static.flashscore.com/res/image/data/Qsg1H1jC-dYgRyyJN.png"
+            "name": "Ho Chi Minh",
+            "logo": "https://static.flashscore.com/res/image/data/fDAcQI86-pnSvBhcE.png"
         },
         "team2": {
-            "name": "ASO Chlef",
-            "logo": "https://static.flashscore.com/res/image/data/ADFSfKWH-zgzLiH7t.png"
+            "name": "Kuching City FC",
+            "logo": "https://static.flashscore.com/res/image/data/YJfB8WVH-vX1Rxbwd.png"
         },
-        "kickoff_time": "19:00"
+        "kickoff_time": "11:00"
     },
     {
-        "id": "Maccabi Tel Aviv-Zalgiris Kaunas",
+        "id": "Manila Digger-Buriram",
+        "league": "ASIA - ASEAN Club Championship",
+        "sport": "soccer",
+        "team1": {
+            "name": "Manila Digger",
+            "logo": "https://static.flashscore.com/res/image/data/jg6MxLPq-GjMnLEuj.png"
+        },
+        "team2": {
+            "name": "Buriram",
+            "logo": "https://static.flashscore.com/res/image/data/Q9V0grlC-AHLMjQO5.png"
+        },
+        "kickoff_time": "11:00"
+    },
+    {
+        "id": "Borneo-Ratchaburi",
+        "league": "ASIA - ASEAN Club Championship",
+        "sport": "soccer",
+        "team1": {
+            "name": "Borneo",
+            "logo": "https://static.flashscore.com/res/image/data/xvzHySR0-SKnIGW8l.png"
+        },
+        "team2": {
+            "name": "Ratchaburi",
+            "logo": "https://static.flashscore.com/res/image/data/UojoWS86-EqcBTBE3.png"
+        },
+        "kickoff_time": "12:00"
+    },
+    {
+        "id": "Besiktas-Olimpia Milano",
         "league": "EUROPE - Euroleague",
         "sport": "basketball",
         "team1": {
-            "name": "Maccabi Tel Aviv",
-            "logo": "https://static.flashscore.com/res/image/data/dIcvedS0-f9Tgtd9a.png"
+            "name": "Besiktas",
+            "logo": "https://static.flashscore.com/res/image/data/fkcNObgT-U9rBY3Yf.png"
         },
         "team2": {
-            "name": "Zalgiris Kaunas",
-            "logo": "https://static.flashscore.com/res/image/data/6TE3tK8k-t6LeClkp.png"
+            "name": "Olimpia Milano",
+            "logo": "https://static.flashscore.com/res/image/data/djqBDIA6-xQ4mPAxG.png"
         },
         "kickoff_time": "17:00"
     },
     {
-        "id": "Anadolu Efes-Partizan Mozzart Bet",
+        "id": "Panathinaikos-Crvena Zvezda Meridianbet",
         "league": "EUROPE - Euroleague",
         "sport": "basketball",
         "team1": {
-            "name": "Anadolu Efes",
-            "logo": "https://static.flashscore.com/res/image/data/zDVhqpjT-t4ltjk96.png"
+            "name": "Panathinaikos",
+            "logo": "https://static.flashscore.com/res/image/data/42RuzvU0-0vzI4JeD.png"
         },
         "team2": {
-            "name": "Partizan Mozzart Bet",
-            "logo": "https://static.flashscore.com/res/image/data/0vnTQnA6-boCH78dB.png"
-        },
-        "kickoff_time": "17:15"
-    },
-    {
-        "id": "Fenerbahce-Hapoel Tel Aviv",
-        "league": "EUROPE - Euroleague",
-        "sport": "basketball",
-        "team1": {
-            "name": "Fenerbahce",
-            "logo": "https://static.flashscore.com/res/image/data/4dx8d8kC-4O6TfMXl.png"
-        },
-        "team2": {
-            "name": "Hapoel Tel Aviv",
-            "logo": "https://static.flashscore.com/res/image/data/SMIdYniC-QmUm6Xj3.png"
+            "name": "Crvena Zvezda Meridianbet",
+            "logo": "https://static.flashscore.com/res/image/data/xQldm47k-YwJ7p7q9.png"
         },
         "kickoff_time": "19:15"
     },
     {
-        "id": "Valencia-Dubai",
+        "id": "Baskonia-Barcelona",
         "league": "EUROPE - Euroleague",
         "sport": "basketball",
         "team1": {
-            "name": "Valencia",
-            "logo": "https://static.flashscore.com/res/image/data/juNjUlle-0xo9H7fm.png"
+            "name": "Baskonia",
+            "logo": "https://static.flashscore.com/res/image/data/xGQhkdAN-hhuZJcqF.png"
         },
         "team2": {
-            "name": "Dubai",
-            "logo": "https://static.flashscore.com/res/image/data/tQaiVdWH-8UKNAPGH.png"
+            "name": "Barcelona",
+            "logo": "https://static.flashscore.com/res/image/data/4E1IJGS0-AZCWGI9F.png"
         },
         "kickoff_time": "19:30"
     },
     {
-        "id": "Virtus Bologna-Lyon-Villeurbanne",
-        "league": "EUROPE - Euroleague",
-        "sport": "basketball",
-        "team1": {
-            "name": "Virtus Bologna",
-            "logo": "https://static.flashscore.com/res/image/data/z15VGp7k-8nbIunjj.png"
-        },
-        "team2": {
-            "name": "Lyon-Villeurbanne",
-            "logo": "https://static.flashscore.com/res/image/data/SMBsIySq-dE1HHY1q.png"
-        },
-        "kickoff_time": "19:30"
-    },
-    {
-        "id": "Paris-Olympiacos",
-        "league": "EUROPE - Euroleague",
-        "sport": "basketball",
-        "team1": {
-            "name": "Paris",
-            "logo": "https://static.flashscore.com/res/image/data/ANWtRwA6-QNf9AhkE.png"
-        },
-        "team2": {
-            "name": "Olympiacos",
-            "logo": "https://static.flashscore.com/res/image/data/p6ftzEPq-rXhVDRnT.png"
-        },
-        "kickoff_time": "19:45"
-    },
-    {
-        "id": "Real Madrid-Bayern",
-        "league": "EUROPE - Euroleague",
-        "sport": "basketball",
-        "team1": {
-            "name": "Real Madrid",
-            "logo": "https://static.flashscore.com/res/image/data/2edKw8Pq-bXlcmj9T.png"
-        },
-        "team2": {
-            "name": "Bayern",
-            "logo": "https://static.flashscore.com/res/image/data/jNcUW5kC-zqHC3Kug.png"
-        },
-        "kickoff_time": "19:45"
-    },
-    {
-        "id": "Balkan-BC Roma",
+        "id": "Turk Telekom-Venezia",
         "league": "EUROPE - Eurocup",
         "sport": "basketball",
         "team1": {
-            "name": "Balkan",
-            "logo": "https://static.flashscore.com/res/image/data/4Eiud77k-pr2Zisqr.png"
+            "name": "Turk Telekom",
+            "logo": "https://static.flashscore.com/res/image/data/nJ6mQ78k-OtF4vdrQ.png"
         },
         "team2": {
-            "name": "BC Roma",
-            "logo": "https://static.flashscore.com/res/image/data/tMckhhQq-4fBF3aZA.png"
+            "name": "Venezia",
+            "logo": "https://static.flashscore.com/res/image/data/nTbtmYRq-tSCG6m9b.png"
+        },
+        "kickoff_time": "16:30"
+    },
+    {
+        "id": "Cluj-Napoca-Siauliai",
+        "league": "EUROPE - Eurocup",
+        "sport": "basketball",
+        "team1": {
+            "name": "Cluj-Napoca",
+            "logo": "https://static.flashscore.com/res/image/data/4YMtG7R0-xWywdZMO.png"
+        },
+        "team2": {
+            "name": "Siauliai",
+            "logo": "https://static.flashscore.com/res/image/data/j3FHBsBN-xz8dr48c.png"
         },
         "kickoff_time": "17:00"
     },
     {
-        "id": "Frankfurt-London Lions",
+        "id": "Cedevita Olimpija-Rigas Zelli",
         "league": "EUROPE - Eurocup",
         "sport": "basketball",
         "team1": {
-            "name": "Frankfurt",
+            "name": "Cedevita Olimpija",
+            "logo": "https://static.flashscore.com/res/image/data/GEUdU5iT-E9So8n8h.png"
+        },
+        "team2": {
+            "name": "Rigas Zelli",
+            "logo": "https://static.flashscore.com/res/image/data/tG8A1FA6-hEWCMuC0.png"
+        },
+        "kickoff_time": "17:30"
+    },
+    {
+        "id": "Buducnost-Tofas",
+        "league": "EUROPE - Eurocup",
+        "sport": "basketball",
+        "team1": {
+            "name": "Buducnost",
+            "logo": "https://static.flashscore.com/res/image/data/ruN87uB6-zo2PgGGC.png"
+        },
+        "team2": {
+            "name": "Tofas",
+            "logo": "https://static.flashscore.com/res/image/data/841r5TPq-zNsHqxKa.png"
+        },
+        "kickoff_time": "18:00"
+    },
+    {
+        "id": "Chemnitz-Trento",
+        "league": "EUROPE - Eurocup",
+        "sport": "basketball",
+        "team1": {
+            "name": "Chemnitz",
+            "logo": "https://static.flashscore.com/res/image/data/4dk9h1U0-KCl2saBT.png"
+        },
+        "team2": {
+            "name": "Trento",
+            "logo": "https://static.flashscore.com/res/image/data/lSZ6pRR0-EkQLPL3I.png"
+        },
+        "kickoff_time": "18:00"
+    },
+    {
+        "id": "PAOK-Lietkabelis",
+        "league": "EUROPE - Eurocup",
+        "sport": "basketball",
+        "team1": {
+            "name": "PAOK",
             "logo": ""
         },
         "team2": {
-            "name": "London Lions",
+            "name": "Lietkabelis",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Tortona-Aris",
+        "id": "JL Bourg-Neptunas",
         "league": "EUROPE - Eurocup",
         "sport": "basketball",
         "team1": {
-            "name": "Tortona",
+            "name": "JL Bourg",
             "logo": ""
         },
         "team2": {
-            "name": "Aris",
+            "name": "Neptunas",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Basket Napoli-Slask Wroclaw",
+        "id": "KK Bosna-Ulm",
         "league": "EUROPE - Eurocup",
         "sport": "basketball",
         "team1": {
-            "name": "Basket Napoli",
+            "name": "KK Bosna",
             "logo": ""
         },
         "team2": {
-            "name": "Slask Wroclaw",
+            "name": "Ulm",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Rostock-Le Mans",
+        "id": "Hapoel Jerusalem-San Pablo Burgos",
         "league": "EUROPE - Eurocup",
         "sport": "basketball",
         "team1": {
-            "name": "Rostock",
+            "name": "Hapoel Jerusalem",
             "logo": ""
         },
         "team2": {
-            "name": "Le Mans",
+            "name": "San Pablo Burgos",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Manresa-Bahcesehir Kol.",
+        "id": "Maxima Roma-Tenerife",
         "league": "EUROPE - Eurocup",
         "sport": "basketball",
         "team1": {
-            "name": "Manresa",
+            "name": "Maxima Roma",
             "logo": ""
         },
         "team2": {
-            "name": "Bahcesehir Kol.",
+            "name": "Tenerife",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Salon Vilpas-AEK Athens",
+        "id": "Pardubice-Juventus",
         "league": "EUROPE - Champions League",
         "sport": "basketball",
         "team1": {
-            "name": "Salon Vilpas",
+            "name": "Pardubice",
             "logo": ""
         },
         "team2": {
-            "name": "AEK Athens",
+            "name": "Juventus",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Legia-Cibona",
+        "id": "Szombathely-Antwerp Giants",
         "league": "EUROPE - Champions League",
         "sport": "basketball",
         "team1": {
-            "name": "Legia",
+            "name": "Szombathely",
             "logo": ""
         },
         "team2": {
-            "name": "Cibona",
+            "name": "Antwerp Giants",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Reggiana-Unicaja",
+        "id": "Bonn-Joventut Badalona",
         "league": "EUROPE - Champions League",
         "sport": "basketball",
         "team1": {
-            "name": "Reggiana",
+            "name": "Bonn",
             "logo": ""
         },
         "team2": {
-            "name": "Unicaja",
+            "name": "Joventut Badalona",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Strasbourg-Galatasaray",
+        "id": "FC Porto-Bnei Herzliya",
         "league": "EUROPE - Champions League",
         "sport": "basketball",
         "team1": {
-            "name": "Strasbourg",
+            "name": "FC Porto",
             "logo": ""
         },
         "team2": {
-            "name": "Galatasaray",
+            "name": "Bnei Herzliya",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Charlotte Hornets-Toronto Raptors",
+        "id": "Cleveland Cavaliers-San Antonio Spurs",
         "league": "USA - NBA",
         "sport": "basketball",
         "team1": {
-            "name": "Charlotte Hornets",
+            "name": "Cleveland Cavaliers",
             "logo": ""
         },
         "team2": {
-            "name": "Toronto Raptors",
+            "name": "San Antonio Spurs",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Detroit Pistons-Brooklyn Nets",
+        "id": "Portland Trail Blazers-Denver Nuggets",
         "league": "USA - NBA",
         "sport": "basketball",
         "team1": {
-            "name": "Detroit Pistons",
+            "name": "Portland Trail Blazers",
             "logo": ""
         },
         "team2": {
-            "name": "Brooklyn Nets",
+            "name": "Denver Nuggets",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Orlando Magic-Philadelphia 76ers",
-        "league": "USA - NBA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Orlando Magic",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Philadelphia 76ers",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Boston Celtics-Washington Wizards",
-        "league": "USA - NBA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Boston Celtics",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Washington Wizards",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Chicago Bulls-Miami Heat",
-        "league": "USA - NBA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Chicago Bulls",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Miami Heat",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Dallas Mavericks-Milwaukee Bucks",
-        "league": "USA - NBA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Dallas Mavericks",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Milwaukee Bucks",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Memphis Grizzlies-Golden State Warriors",
-        "league": "USA - NBA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Memphis Grizzlies",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Golden State Warriors",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Houston Rockets-New York Knicks",
-        "league": "USA - NBA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Houston Rockets",
-            "logo": ""
-        },
-        "team2": {
-            "name": "New York Knicks",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Phoenix Suns-Atlanta Hawks",
-        "league": "USA - NBA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Phoenix Suns",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Atlanta Hawks",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Utah Jazz-Minnesota Timberwolves",
-        "league": "USA - NBA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Utah Jazz",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Minnesota Timberwolves",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Los Angeles Lakers-New Orleans Pelicans",
-        "league": "USA - NBA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Los Angeles Lakers",
-            "logo": ""
-        },
-        "team2": {
-            "name": "New Orleans Pelicans",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Cincinnati-Stetson",
+        "id": "Charlotte-Iona",
         "league": "USA - NCAA",
         "sport": "basketball",
         "team1": {
-            "name": "Cincinnati",
+            "name": "Charlotte",
             "logo": ""
         },
         "team2": {
-            "name": "Stetson",
+            "name": "Iona",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Howard-Towson",
+        "id": "Dayton-UTRGV",
         "league": "USA - NCAA",
         "sport": "basketball",
         "team1": {
-            "name": "Howard",
+            "name": "Dayton",
             "logo": ""
         },
         "team2": {
-            "name": "Towson",
+            "name": "UTRGV",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "UT Martin-Northwestern St.",
+        "id": "Duke-Campbell",
         "league": "USA - NCAA",
         "sport": "basketball",
         "team1": {
+            "name": "Duke",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Campbell",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Duquesne-Delaware",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Duquesne",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Delaware",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "East Tennessee St-Northern Kentucky",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "East Tennessee St",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Northern Kentucky",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "High Point-N. Carolina Central",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "High Point",
+            "logo": ""
+        },
+        "team2": {
+            "name": "N. Carolina Central",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Holy Cross-Lesley",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Holy Cross",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Lesley",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Illinois (Chi.)-Indiana State",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Illinois (Chi.)",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Indiana State",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Lindenwood-Westminster Blue Jays",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Lindenwood",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Westminster Blue Jays",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "NC State-North Carolina",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "NC State",
+            "logo": ""
+        },
+        "team2": {
+            "name": "North Carolina",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Ole Miss-Youngstown State",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Ole Miss",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Youngstown State",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Pittsburgh-Drexel",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Pittsburgh",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Drexel",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Radford-Bluefield Col.",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Radford",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Bluefield Col.",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Seton Hall-NC Greensboro",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Seton Hall",
+            "logo": ""
+        },
+        "team2": {
+            "name": "NC Greensboro",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "UConn-Delaware State",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "UConn",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Delaware State",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "VCU Rams-Central Connecticut State",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "VCU Rams",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Central Connecticut State",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Central Arkansas-East Texas A&M",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Central Arkansas",
+            "logo": ""
+        },
+        "team2": {
+            "name": "East Texas A&M",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Mississippi St.-Miss. Valley St.",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Mississippi St.",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Miss. Valley St.",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Texas Tech-Incarnate Word",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Texas Tech",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Incarnate Word",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "UTSA Roadrunners-Our Lady Of The Lake",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "UTSA Roadrunners",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Our Lady Of The Lake",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Alabama A&M-Lemoyne-Owen",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Alabama A&M",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Lemoyne-Owen",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Auburn-Middle Tenn. St.",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Auburn",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Middle Tenn. St.",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Creighton-Mount St. Mary's",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Creighton",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Mount St. Mary's",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Evansville-Drake",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Evansville",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Drake",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Maryland-Morgan State",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Maryland",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Morgan State",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "St. Louis Billikens-Florida A&M",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "St. Louis Billikens",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Florida A&M",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "St. Thomas (Minn.)-UC San Diego",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "St. Thomas (Minn.)",
+            "logo": ""
+        },
+        "team2": {
+            "name": "UC San Diego",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Tulsa-Jackson State",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Tulsa",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Jackson State",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "UALR-Wisc. Milwaukee",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "UALR",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Wisc. Milwaukee",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Nebraska O.-Sam Houston St.",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Nebraska O.",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Sam Houston St.",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Brigham Young-Weber State",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Brigham Young",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Weber State",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Colorado-Cal Poly",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Colorado",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Cal Poly",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "New Mexico-Mercer",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "New Mexico",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Mercer",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "New Mexico State-Pacific",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "New Mexico State",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Pacific",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "South Carolina-Clemson",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "South Carolina",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Clemson",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Wake Forest-Gardner Webb",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Wake Forest",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Gardner Webb",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Seattle-Austin Peay",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Seattle",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Austin Peay",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Arkansas-Pine Bluff-Ecclesia",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Arkansas-Pine Bluff",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Ecclesia",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Jacksonville State-Reinhardt",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Jacksonville State",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Reinhardt",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Rice-CBS Ambassadors",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Rice",
+            "logo": ""
+        },
+        "team2": {
+            "name": "CBS Ambassadors",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Columbia-Norfolk State",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Columbia",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Norfolk State",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Georgia-West Georgia",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Georgia",
+            "logo": ""
+        },
+        "team2": {
+            "name": "West Georgia",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "UMass Lowell-Fisher",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "UMass Lowell",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Fisher",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Buffalo-Akron",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Buffalo",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Akron",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Furman-Wesleyan Univ.",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Furman",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Wesleyan Univ.",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Georgetown-Sacred Heart",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Georgetown",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Sacred Heart",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Penn State-UT Martin",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Penn State",
+            "logo": ""
+        },
+        "team2": {
             "name": "UT Martin",
             "logo": ""
         },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Rutgers-St. Peters",
+        "league": "USA - NCAA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Rutgers",
+            "logo": ""
+        },
         "team2": {
-            "name": "Northwestern St.",
+            "name": "St. Peters",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Belmont-Charleston",
+        "id": "Temple-Dartmouth",
         "league": "USA - NCAA",
         "sport": "basketball",
         "team1": {
-            "name": "Belmont",
+            "name": "Temple",
             "logo": ""
         },
         "team2": {
-            "name": "Charleston",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Wichita State-Cameron",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Wichita State",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Cameron",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "South Dakota St.-Buena Vista",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "South Dakota St.",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Buena Vista",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Southern Miss-Tuskegee",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Southern Miss",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Tuskegee",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Wyoming-Winthrop",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Wyoming",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Winthrop",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "McNeese State-Santa Clara",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "McNeese State",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Santa Clara",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "UC Davis-California Baptist",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "UC Davis",
-            "logo": ""
-        },
-        "team2": {
-            "name": "California Baptist",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Utah Tech-Denver",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Utah Tech",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Denver",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Oregon State-Arizona State",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Oregon State",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Arizona State",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Stanford-Northern Colorado",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Stanford",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Northern Colorado",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Stonehill-Regis College",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Stonehill",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Regis College",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Presbyterian-Allen",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Presbyterian",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Allen",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Samford-Bryan",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Samford",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Bryan",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "UT Arlington-Le Tourneau",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "UT Arlington",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Le Tourneau",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Monmouth-Siena",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Monmouth",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Siena",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Morehead State-North Alabama",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Morehead State",
-            "logo": ""
-        },
-        "team2": {
-            "name": "North Alabama",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Prairie View A&M-Texas College",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Prairie View A&M",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Texas College",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Ohio State-Stony Brook",
-        "league": "USA - NCAA",
-        "sport": "basketball",
-        "team1": {
-            "name": "Ohio State",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Stony Brook",
+            "name": "Dartmouth",
             "logo": ""
         },
         "kickoff_time": ""
@@ -714,7 +1008,7 @@
         "kickoff_time": ""
     },
     {
-        "id": "Boca W-Hindu W",
+        "id": "Boca W-Union Florida W",
         "league": "ARGENTINA - Liga Femenina Women - Apertura - Quadrangular",
         "sport": "basketball",
         "team1": {
@@ -722,13 +1016,13 @@
             "logo": ""
         },
         "team2": {
-            "name": "Hindu W",
+            "name": "Union Florida W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Rocamora W-Obras Sanitarias W",
+        "id": "Rocamora W-Quilmes W",
         "league": "ARGENTINA - Liga Femenina Women - Apertura - Quadrangular",
         "sport": "basketball",
         "team1": {
@@ -736,119 +1030,77 @@
             "logo": ""
         },
         "team2": {
-            "name": "Obras Sanitarias W",
+            "name": "Quilmes W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "San Jose W-Hindu W",
-        "league": "ARGENTINA - Liga Femenina Women - Apertura - Quadrangular",
+        "id": "Perth-Melbourne United",
+        "league": "AUSTRALIA - NBL",
         "sport": "basketball",
         "team1": {
-            "name": "San Jose W",
+            "name": "Perth",
             "logo": ""
         },
         "team2": {
-            "name": "Hindu W",
+            "name": "Melbourne United",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Obras Sanitarias W-Ferro W",
-        "league": "ARGENTINA - Liga Femenina Women - Apertura - Quadrangular",
+        "id": "Olimpia Grodno 2 W-Rguor Minsk W",
+        "league": "BELARUS - Premier League Women - Losers stage",
         "sport": "basketball",
         "team1": {
-            "name": "Obras Sanitarias W",
+            "name": "Olimpia Grodno 2 W",
             "logo": ""
         },
         "team2": {
-            "name": "Ferro W",
+            "name": "Rguor Minsk W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Goyang Sono-Tainan TSG GhostHawks",
-        "league": "ASIA - EASL",
+        "id": "SDUSHOR Minsk W-Victoria Brest W",
+        "league": "BELARUS - Premier League Women - Losers stage",
         "sport": "basketball",
         "team1": {
-            "name": "Goyang Sono",
+            "name": "SDUSHOR Minsk W",
             "logo": ""
         },
         "team2": {
-            "name": "Tainan TSG GhostHawks",
+            "name": "Victoria Brest W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Canberra Capitals W-Sydney W",
-        "league": "AUSTRALIA - WNBL Women",
-        "sport": "basketball",
-        "team1": {
-            "name": "Canberra Capitals W",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Sydney W",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Leuven Bears-CB Liege",
+        "id": "BC Ninane-Okapi Aalst",
         "league": "BELGIUM - Belgian Cup",
         "sport": "basketball",
         "team1": {
-            "name": "Leuven Bears",
+            "name": "BC Ninane",
             "logo": ""
         },
         "team2": {
-            "name": "CB Liege",
+            "name": "Okapi Aalst",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Limburg-Spirou Charleroi",
-        "league": "BELGIUM - Belgian Cup",
+        "id": "Univ. Sucre-La Salle CBBA",
+        "league": "BOLIVIA - Libobasquet - First round",
         "sport": "basketball",
         "team1": {
-            "name": "Limburg",
+            "name": "Univ. Sucre",
             "logo": ""
         },
         "team2": {
-            "name": "Spirou Charleroi",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Spirou Basket W-Namur W",
-        "league": "BELGIUM - Top Division Women",
-        "sport": "basketball",
-        "team1": {
-            "name": "Spirou Basket W",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Namur W",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Borac Banja Luka-Siroki Brijeg",
-        "league": "BOSNIA AND HERZEGOVINA - Prvenstvo BiH",
-        "sport": "basketball",
-        "team1": {
-            "name": "Borac Banja Luka",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Siroki Brijeg",
+            "name": "La Salle CBBA",
             "logo": ""
         },
         "kickoff_time": ""
@@ -882,561 +1134,1233 @@
         "kickoff_time": ""
     },
     {
-        "id": "Qingdao-Xinjiang",
+        "id": "Bauru-Unifacisa",
+        "league": "BRAZIL - NBB",
+        "sport": "basketball",
+        "team1": {
+            "name": "Bauru",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Unifacisa",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Cruzeiro-Mogi",
+        "league": "BRAZIL - NBB",
+        "sport": "basketball",
+        "team1": {
+            "name": "Cruzeiro",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Mogi",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Brasilia-Osasco",
+        "league": "BRAZIL - NBB",
+        "sport": "basketball",
+        "team1": {
+            "name": "Brasilia",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Osasco",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Guangzhou-Sichuan",
         "league": "CHINA - CBA",
         "sport": "basketball",
         "team1": {
-            "name": "Qingdao",
+            "name": "Guangzhou",
             "logo": ""
         },
         "team2": {
-            "name": "Xinjiang",
+            "name": "Sichuan",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Shenzhen-Shandong",
+        "id": "Jiangsu Dragons-Zhejiang Guangsha",
         "league": "CHINA - CBA",
         "sport": "basketball",
         "team1": {
-            "name": "Shenzhen",
+            "name": "Jiangsu Dragons",
             "logo": ""
         },
         "team2": {
-            "name": "Shandong",
+            "name": "Zhejiang Guangsha",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Fujian W-Beijing W",
+        "id": "Liaoning-Beijing",
+        "league": "CHINA - CBA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Liaoning",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Beijing",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Nanjing Tongxi-Jilin",
+        "league": "CHINA - CBA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Nanjing Tongxi",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Jilin",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Shanghai-Ningbo Rockets",
+        "league": "CHINA - CBA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Shanghai",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Ningbo Rockets",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Shanxi Zhongyu-Tianjin",
+        "league": "CHINA - CBA",
+        "sport": "basketball",
+        "team1": {
+            "name": "Shanxi Zhongyu",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Tianjin",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Guangdong W-Wuhan W",
         "league": "CHINA - WCBA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Fujian W",
+            "name": "Guangdong W",
             "logo": ""
         },
         "team2": {
-            "name": "Beijing W",
+            "name": "Wuhan W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Hefei W-Shanghai W",
+        "id": "Hebei W-Sichuan W",
         "league": "CHINA - WCBA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Hefei W",
+            "name": "Hebei W",
             "logo": ""
         },
         "team2": {
-            "name": "Shanghai W",
+            "name": "Sichuan W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Shaanxi Tianze W-Zhejiang Golden Bulls W",
+        "id": "Liaoning W-Jiangsu Phoenix W",
         "league": "CHINA - WCBA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Shaanxi Tianze W",
+            "name": "Liaoning W",
             "logo": ""
         },
         "team2": {
-            "name": "Zhejiang Golden Bulls W",
+            "name": "Jiangsu Phoenix W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Shanxi Xing Rui W-Shandong W",
+        "id": "Xiamen W-Guangxi W",
         "league": "CHINA - WCBA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Shanxi Xing Rui W",
+            "name": "Xiamen W",
             "logo": ""
         },
         "team2": {
-            "name": "Shandong W",
+            "name": "Guangxi W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Sisak W-Ragusa Dubrovnik W",
+        "id": "Xinjiang W-Henan W",
+        "league": "CHINA - WCBA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Xinjiang W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Henan W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Brod na Savi W-Sibenik W",
         "league": "CROATIA - Croatian Cup Women",
         "sport": "basketball",
         "team1": {
-            "name": "Sisak W",
+            "name": "Brod na Savi W",
             "logo": ""
         },
         "team2": {
-            "name": "Ragusa Dubrovnik W",
+            "name": "Sibenik W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Plamen Pozega W-Zadar W",
-        "league": "CROATIA - Croatian Cup Women",
+        "id": "Basket Ostrava W-KP Brno W",
+        "league": "CZECH REPUBLIC - Czech Cup Women",
         "sport": "basketball",
         "team1": {
-            "name": "Plamen Pozega W",
+            "name": "Basket Ostrava W",
             "logo": ""
         },
         "team2": {
-            "name": "Zadar W",
+            "name": "KP Brno W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Litomerice-CZ.ACADEMY",
-        "league": "CZECH REPUBLIC - 1. Liga",
+        "id": "Hradec Kralove W-Ostrava W",
+        "league": "CZECH REPUBLIC - Czech Cup Women",
         "sport": "basketball",
         "team1": {
-            "name": "Litomerice",
+            "name": "Hradec Kralove W",
             "logo": ""
         },
         "team2": {
-            "name": "CZ.ACADEMY",
+            "name": "Ostrava W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Holbaek-Stenhus-Team FOG Naestved",
+        "id": "Brandys nad Labem W-Chomutov W",
+        "league": "CZECH REPUBLIC - Czech Cup Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Brandys nad Labem W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Chomutov W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Horsens-Svendborg",
         "league": "DENMARK - Basketligaen",
         "sport": "basketball",
         "team1": {
-            "name": "Holbaek-Stenhus",
+            "name": "Horsens",
             "logo": ""
         },
         "team2": {
-            "name": "Team FOG Naestved",
+            "name": "Svendborg",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Vaerlose-Gladsaxe",
+        "id": "Vejen-Randers",
         "league": "DENMARK - Basketligaen",
         "sport": "basketball",
         "team1": {
-            "name": "Vaerlose",
+            "name": "Vejen",
             "logo": ""
         },
         "team2": {
-            "name": "Gladsaxe",
+            "name": "Randers",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Denizli Basket-Landau Lions",
+        "id": "Copenhagen-BMS Herlev",
+        "league": "DENMARK - Basketligaen",
+        "sport": "basketball",
+        "team1": {
+            "name": "Copenhagen",
+            "logo": ""
+        },
+        "team2": {
+            "name": "BMS Herlev",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "BMS Herlev W-Skovbakken W",
+        "league": "DENMARK - Kvindebasketligaen Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "BMS Herlev W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Skovbakken W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Esenler Erokspor-Kolossos Rhodes",
         "league": "EUROPE - FIBA Europe Cup",
         "sport": "basketball",
         "team1": {
-            "name": "Denizli Basket",
+            "name": "Esenler Erokspor",
             "logo": ""
         },
         "team2": {
-            "name": "Landau Lions",
+            "name": "Kolossos Rhodes",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Mykonos-VEF Riga",
+        "id": "Korfez Basket-Valmiera Glass Via",
         "league": "EUROPE - FIBA Europe Cup",
         "sport": "basketball",
         "team1": {
-            "name": "Mykonos",
+            "name": "Korfez Basket",
             "logo": ""
         },
         "team2": {
-            "name": "VEF Riga",
+            "name": "Valmiera Glass Via",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "BC Kalev-Manchester Basketball",
+        "id": "AEK Larnaca-MZT Skopje",
         "league": "EUROPE - FIBA Europe Cup",
         "sport": "basketball",
         "team1": {
-            "name": "BC Kalev",
+            "name": "AEK Larnaca",
             "logo": ""
         },
         "team2": {
-            "name": "Manchester Basketball",
+            "name": "MZT Skopje",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Levice-Dinamo Bucharest",
+        "id": "Bakken Bears-BC Prievidza",
         "league": "EUROPE - FIBA Europe Cup",
         "sport": "basketball",
         "team1": {
-            "name": "Levice",
+            "name": "Bakken Bears",
             "logo": ""
         },
         "team2": {
-            "name": "Dinamo Bucharest",
+            "name": "BC Prievidza",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Chalon/Saone-Bashkimi",
+        "id": "CSM Oradea-Neftchi IK",
         "league": "EUROPE - FIBA Europe Cup",
         "sport": "basketball",
         "team1": {
-            "name": "Chalon/Saone",
+            "name": "CSM Oradea",
             "logo": ""
         },
         "team2": {
-            "name": "Bashkimi",
+            "name": "Neftchi IK",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Nancy-Szczecin",
+        "id": "Keravnos-Vienna Basket",
         "league": "EUROPE - FIBA Europe Cup",
         "sport": "basketball",
         "team1": {
-            "name": "Nancy",
+            "name": "Keravnos",
             "logo": ""
         },
         "team2": {
-            "name": "Szczecin",
+            "name": "Vienna Basket",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Oostende-Zielona Gora",
+        "id": "Parnu-Nitra Blue Wings",
         "league": "EUROPE - FIBA Europe Cup",
         "sport": "basketball",
         "team1": {
-            "name": "Oostende",
+            "name": "Parnu",
             "logo": ""
         },
         "team2": {
-            "name": "Zielona Gora",
+            "name": "Nitra Blue Wings",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Donar Groningen-Mechelen",
-        "league": "EUROPE - BNXT League",
+        "id": "Promitheas-Split",
+        "league": "EUROPE - FIBA Europe Cup",
         "sport": "basketball",
         "team1": {
-            "name": "Donar Groningen",
+            "name": "Promitheas",
             "logo": ""
         },
         "team2": {
-            "name": "Mechelen",
+            "name": "Split",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Voluntari-AEL",
+        "id": "Rilski Sportist-SCM Craiova",
+        "league": "EUROPE - FIBA Europe Cup",
+        "sport": "basketball",
+        "team1": {
+            "name": "Rilski Sportist",
+            "logo": ""
+        },
+        "team2": {
+            "name": "SCM Craiova",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Iraklis-Tartu Ulikool",
+        "league": "EUROPE - FIBA Europe Cup",
+        "sport": "basketball",
+        "team1": {
+            "name": "Iraklis",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Tartu Ulikool",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Trepca-Batumi",
+        "league": "EUROPE - FIBA Europe Cup",
+        "sport": "basketball",
+        "team1": {
+            "name": "Trepca",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Batumi",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Dziki Warszawa-Wurzburg",
+        "league": "EUROPE - FIBA Europe Cup",
+        "sport": "basketball",
+        "team1": {
+            "name": "Dziki Warszawa",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Wurzburg",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Sporting CP-Gence",
+        "league": "EUROPE - FIBA Europe Cup",
+        "sport": "basketball",
+        "team1": {
+            "name": "Sporting CP",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Gence",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Basquet Girona-Szolnoki Olaj",
+        "league": "EUROPE - FIBA Europe Cup",
+        "sport": "basketball",
+        "team1": {
+            "name": "Basquet Girona",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Szolnoki Olaj",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Fribourg Olympic-Lok. Plovdiv",
+        "league": "EUROPE - FIBA Europe Cup",
+        "sport": "basketball",
+        "team1": {
+            "name": "Fribourg Olympic",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Lok. Plovdiv",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Trier-Opava",
+        "league": "EUROPE - FIBA Europe Cup",
+        "sport": "basketball",
+        "team1": {
+            "name": "Trier",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Opava",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Benfica-Geneva Lions",
+        "league": "EUROPE - FIBA Europe Cup",
+        "sport": "basketball",
+        "team1": {
+            "name": "Benfica",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Geneva Lions",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Fyllingen-Alkar",
         "league": "EUROPE - ENBL",
         "sport": "basketball",
         "team1": {
-            "name": "Voluntari",
+            "name": "Fyllingen",
             "logo": ""
         },
         "team2": {
-            "name": "AEL",
+            "name": "Alkar",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Anwil Wloclawek-Spartak Pleven",
+        "id": "Kapfenberg Bulls-Dubrava",
         "league": "EUROPE - ENBL",
         "sport": "basketball",
         "team1": {
-            "name": "Anwil Wloclawek",
+            "name": "Kapfenberg Bulls",
             "logo": ""
         },
         "team2": {
-            "name": "Spartak Pleven",
+            "name": "Dubrava",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Latvijas Universitate-Rigas Juniori",
+        "id": "Zrinjski Mostar-Tal Tech",
+        "league": "EUROPE - ENBL",
+        "sport": "basketball",
+        "team1": {
+            "name": "Zrinjski Mostar",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Tal Tech",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Bristol Flyers-Jonava",
+        "league": "EUROPE - ENBL",
+        "sport": "basketball",
+        "team1": {
+            "name": "Bristol Flyers",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Jonava",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "BK Liepaja-Ventspils",
         "league": "EUROPE - Latvian-Estonian League",
         "sport": "basketball",
         "team1": {
-            "name": "Latvijas Universitate",
+            "name": "BK Liepaja",
             "logo": ""
         },
         "team2": {
-            "name": "Rigas Juniori",
+            "name": "Ventspils",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "KTP Kotka Basket-Pyrinto Tampere",
+        "id": "Fenerbahce W-Bourges W",
+        "league": "EUROPE - Euroleague Women - Second stage",
+        "sport": "basketball",
+        "team1": {
+            "name": "Fenerbahce W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Bourges W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Kibirkstis Vilnius W-Galatasaray W",
+        "league": "EUROPE - Euroleague Women - Second stage",
+        "sport": "basketball",
+        "team1": {
+            "name": "Kibirkstis Vilnius W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Galatasaray W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Flammes Carolo W-USK Prague W",
+        "league": "EUROPE - Euroleague Women - Second stage",
+        "sport": "basketball",
+        "team1": {
+            "name": "Flammes Carolo W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "USK Prague W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Landes W-Schio W",
+        "league": "EUROPE - Euroleague Women - Second stage",
+        "sport": "basketball",
+        "team1": {
+            "name": "Landes W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Schio W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Valencia W-Emlak Konut W",
+        "league": "EUROPE - Euroleague Women - Second stage",
+        "sport": "basketball",
+        "team1": {
+            "name": "Valencia W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Emlak Konut W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Zaragoza W-Crvena zvezda W",
+        "league": "EUROPE - Euroleague Women - Second stage",
+        "sport": "basketball",
+        "team1": {
+            "name": "Zaragoza W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Crvena zvezda W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Buducnost W-Montana 2003 W",
+        "league": "EUROPE - WABA League Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Buducnost W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Montana 2003 W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Kataja-Lahti Basketball",
         "league": "FINLAND - Korisliiga",
         "sport": "basketball",
         "team1": {
-            "name": "KTP Kotka Basket",
+            "name": "Kataja",
             "logo": ""
         },
         "team2": {
-            "name": "Pyrinto Tampere",
+            "name": "Lahti Basketball",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Huima-Jyvaskyla",
-        "league": "FINLAND - I Divisioona A",
+        "id": "Kipina-Bisons Loimaa",
+        "league": "FINLAND - Korisliiga",
         "sport": "basketball",
         "team1": {
-            "name": "Huima",
+            "name": "Kipina",
             "logo": ""
         },
         "team2": {
-            "name": "Jyvaskyla",
+            "name": "Bisons Loimaa",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Chalons-Reims-Ada Blois",
-        "league": "FRANCE - Elite 2",
+        "id": "BC Nokia W-Tapiolan Honka W",
+        "league": "FINLAND - Korisliiga Women",
         "sport": "basketball",
         "team1": {
-            "name": "Chalons-Reims",
+            "name": "BC Nokia W",
             "logo": ""
         },
         "team2": {
-            "name": "Ada Blois",
+            "name": "Tapiolan Honka W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Trith W-ESB Villeneuve W",
+        "id": "Torpan Pojat Helsinki W-PeKa W",
+        "league": "FINLAND - Korisliiga Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Torpan Pojat Helsinki W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "PeKa W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Vimpelin Veto W-Pyrinto W",
+        "league": "FINLAND - Korisliiga Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Vimpelin Veto W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Pyrinto W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Espoo Team W-Kouvottaret W",
+        "league": "FINLAND - Korisliiga Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Espoo Team W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Kouvottaret W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Chartres W-Charnay Bourgogne Sud W",
         "league": "FRANCE - French Cup Women",
         "sport": "basketball",
         "team1": {
-            "name": "Trith W",
+            "name": "Chartres W",
             "logo": ""
         },
         "team2": {
-            "name": "ESB Villeneuve W",
+            "name": "Charnay Bourgogne Sud W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Fjolnir W-Haukar W",
+        "id": "Lattes Montpellier W-Lyon W",
+        "league": "FRANCE - French Cup Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Lattes Montpellier W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Lyon W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Pays Voironnais W-Landerneau Bretagne W",
+        "league": "FRANCE - French Cup Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Pays Voironnais W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Landerneau Bretagne W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Toulouse W-Angers W",
+        "league": "FRANCE - French Cup Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Toulouse W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Angers W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Basketball Braunschweig-Alba Berlin",
+        "league": "GERMANY - BBL",
+        "sport": "basketball",
+        "team1": {
+            "name": "Basketball Braunschweig",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Alba Berlin",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Keflavik W-Tindastoll W",
         "league": "ICELAND - Premier League Women",
         "sport": "basketball",
         "team1": {
-            "name": "Fjolnir W",
+            "name": "Keflavik W",
             "logo": ""
         },
         "team2": {
-            "name": "Haukar W",
+            "name": "Tindastoll W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Grindavik W-Armann W",
+        "id": "Stjarnan W-KR Reykjavik W",
         "league": "ICELAND - Premier League Women",
         "sport": "basketball",
         "team1": {
-            "name": "Grindavik W",
+            "name": "Stjarnan W",
             "logo": ""
         },
         "team2": {
-            "name": "Armann W",
+            "name": "KR Reykjavik W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Njardvik W-Valur W",
-        "league": "ICELAND - Premier League Women",
+        "id": "Fortitudo Bologna-Pesaro",
+        "league": "ITALY - Serie A2",
         "sport": "basketball",
         "team1": {
-            "name": "Njardvik W",
+            "name": "Fortitudo Bologna",
             "logo": ""
         },
         "team2": {
-            "name": "Valur W",
+            "name": "Pesaro",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Ironi Nahariya-Otef Darom",
-        "league": "ISRAEL - Liga Leumit",
+        "id": "Cento-Mestre",
+        "league": "ITALY - Serie A2",
         "sport": "basketball",
         "team1": {
-            "name": "Ironi Nahariya",
+            "name": "Cento",
             "logo": ""
         },
         "team2": {
-            "name": "Otef Darom",
+            "name": "Mestre",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Hapoel Haifa-Maccabi Petah Tikva",
-        "league": "ISRAEL - Liga Leumit",
+        "id": "JuVi Cremona-Rimini",
+        "league": "ITALY - Serie A2",
         "sport": "basketball",
         "team1": {
-            "name": "Hapoel Haifa",
+            "name": "JuVi Cremona",
             "logo": ""
         },
         "team2": {
-            "name": "Maccabi Petah Tikva",
+            "name": "Rimini",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Maccabi Kiryat Gat-Ramat Hasharon",
-        "league": "ISRAEL - Liga Leumit",
+        "id": "Montecatini-Ruvo Di Puglia",
+        "league": "ITALY - Serie A2",
         "sport": "basketball",
         "team1": {
-            "name": "Maccabi Kiryat Gat",
+            "name": "Montecatini",
             "logo": ""
         },
         "team2": {
-            "name": "Ramat Hasharon",
+            "name": "Ruvo Di Puglia",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Elitzur Ashkelon-Migdal Haemek",
-        "league": "ISRAEL - Liga Leumit",
+        "id": "Pistoia-Avellino Basket",
+        "league": "ITALY - Serie A2",
         "sport": "basketball",
         "team1": {
-            "name": "Elitzur Ashkelon",
+            "name": "Pistoia",
             "logo": ""
         },
         "team2": {
-            "name": "Migdal Haemek",
+            "name": "Avellino Basket",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Elitzur Maccabi Netanya-Maccabi Rehovot",
-        "league": "ISRAEL - Liga Leumit",
+        "id": "Sassari-Brindisi",
+        "league": "ITALY - Serie A2",
         "sport": "basketball",
         "team1": {
-            "name": "Elitzur Maccabi Netanya",
+            "name": "Sassari",
             "logo": ""
         },
         "team2": {
-            "name": "Maccabi Rehovot",
+            "name": "Brindisi",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Maccabi Raanana-Elitzur Shomron",
-        "league": "ISRAEL - Liga Leumit",
+        "id": "Urania Milano-Forli",
+        "league": "ITALY - Serie A2",
         "sport": "basketball",
         "team1": {
-            "name": "Maccabi Raanana",
+            "name": "Urania Milano",
             "logo": ""
         },
         "team2": {
-            "name": "Elitzur Shomron",
+            "name": "Forli",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "H. Hevel Modiin-Maccabi Kiryat Motzkin",
-        "league": "ISRAEL - Liga Leumit",
+        "id": "Libertas Livorno-Cividale",
+        "league": "ITALY - Serie A2",
         "sport": "basketball",
         "team1": {
-            "name": "H. Hevel Modiin",
+            "name": "Libertas Livorno",
             "logo": ""
         },
         "team2": {
-            "name": "Maccabi Kiryat Motzkin",
+            "name": "Cividale",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Kumamoto-Kagoshima Rebnise",
-        "league": "JAPAN - B.League One",
+        "id": "Sebastiani Rieti-Basket Torino",
+        "league": "ITALY - Serie A2",
         "sport": "basketball",
         "team1": {
-            "name": "Kumamoto",
+            "name": "Sebastiani Rieti",
             "logo": ""
         },
         "team2": {
-            "name": "Kagoshima Rebnise",
+            "name": "Basket Torino",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Tokyo United BC-Fukui",
-        "league": "JAPAN - B.League One",
+        "id": "Vigevano-Caserta",
+        "league": "ITALY - Serie A2",
         "sport": "basketball",
         "team1": {
-            "name": "Tokyo United BC",
+            "name": "Vigevano",
             "logo": ""
         },
         "team2": {
-            "name": "Fukui",
+            "name": "Caserta",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "ChelSU Kostanay-Karaganda",
+        "id": "Chiba-Diamond Dolphins",
+        "league": "JAPAN - B.League Premier",
+        "sport": "basketball",
+        "team1": {
+            "name": "Chiba",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Diamond Dolphins",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Kobe-Shimane",
+        "league": "JAPAN - B.League Premier",
+        "sport": "basketball",
+        "team1": {
+            "name": "Kobe",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Shimane",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Nagasaki-Altiri Chiba",
+        "league": "JAPAN - B.League Premier",
+        "sport": "basketball",
+        "team1": {
+            "name": "Nagasaki",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Altiri Chiba",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "NeoPhoenix-Akita",
+        "league": "JAPAN - B.League Premier",
+        "sport": "basketball",
+        "team1": {
+            "name": "NeoPhoenix",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Akita",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Osaka-Toyama",
+        "league": "JAPAN - B.League Premier",
+        "sport": "basketball",
+        "team1": {
+            "name": "Osaka",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Toyama",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Sendai-Levanga Hokkaido",
+        "league": "JAPAN - B.League Premier",
+        "sport": "basketball",
+        "team1": {
+            "name": "Sendai",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Levanga Hokkaido",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Shiga-Ibaraki Robots",
+        "league": "JAPAN - B.League Premier",
+        "sport": "basketball",
+        "team1": {
+            "name": "Shiga",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Ibaraki Robots",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Tokyo Sunrockers-Saga",
+        "league": "JAPAN - B.League Premier",
+        "sport": "basketball",
+        "team1": {
+            "name": "Tokyo Sunrockers",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Saga",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Yokohama-Hiroshima D.",
+        "league": "JAPAN - B.League Premier",
+        "sport": "basketball",
+        "team1": {
+            "name": "Yokohama",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Hiroshima D.",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Kyoto-Gunma",
+        "league": "JAPAN - B.League Premier",
+        "sport": "basketball",
+        "team1": {
+            "name": "Kyoto",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Gunma",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Ryukyu-Utsunomiya Brex",
+        "league": "JAPAN - B.League Premier",
+        "sport": "basketball",
+        "team1": {
+            "name": "Ryukyu",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Utsunomiya Brex",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "SeaHorses Mikawa-Alvark",
+        "league": "JAPAN - B.League Premier",
+        "sport": "basketball",
+        "team1": {
+            "name": "SeaHorses Mikawa",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Alvark",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Arlans-ChelSU Kostanay",
         "league": "KAZAKHSTAN - Higher League",
         "sport": "basketball",
         "team1": {
+            "name": "Arlans",
+            "logo": ""
+        },
+        "team2": {
             "name": "ChelSU Kostanay",
             "logo": ""
         },
-        "team2": {
-            "name": "Karaganda",
-            "logo": ""
-        },
         "kickoff_time": ""
     },
     {
-        "id": "Tulpar-Arlans",
+        "id": "Karaganda-Tulpar",
         "league": "KAZAKHSTAN - Higher League",
         "sport": "basketball",
         "team1": {
-            "name": "Tulpar",
+            "name": "Karaganda",
             "logo": ""
         },
         "team2": {
-            "name": "Arlans",
+            "name": "Tulpar",
             "logo": ""
         },
         "kickoff_time": ""
@@ -1456,351 +2380,869 @@
         "kickoff_time": ""
     },
     {
-        "id": "Homenetmen Beirut-Hoops",
+        "id": "NSA-Antonine",
         "league": "LEBANON - Division 1",
         "sport": "basketball",
         "team1": {
-            "name": "Homenetmen Beirut",
+            "name": "NSA",
             "logo": ""
         },
         "team2": {
-            "name": "Hoops",
+            "name": "Antonine",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Silute-Kauno Atletas",
-        "league": "LITHUANIA - NKL",
-        "sport": "basketball",
-        "team1": {
-            "name": "Silute",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Kauno Atletas",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Taurage-Jurbarkas",
+        "id": "Gargzdai-Nevezis",
         "league": "LITHUANIA - King Mindaugas Cup",
         "sport": "basketball",
         "team1": {
-            "name": "Taurage",
+            "name": "Gargzdai",
             "logo": ""
         },
         "team2": {
-            "name": "Jurbarkas",
+            "name": "Nevezis",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "LCC W-Rokiskis W",
+        "id": "TTT Riga W-Siauliai W",
         "league": "LITHUANIA - Moteru Lyga Women",
         "sport": "basketball",
         "team1": {
-            "name": "LCC W",
+            "name": "TTT Riga W",
             "logo": ""
         },
         "team2": {
-            "name": "Rokiskis W",
+            "name": "Siauliai W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Amicale Steesel W-Les Sangliers Wooltz W",
+        "id": "RSU Merks W-Alytaus Dzukija W",
+        "league": "LITHUANIA - Moteru Lyga Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "RSU Merks W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Alytaus Dzukija W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Bertrange-Amicale Steesel",
+        "league": "LUXEMBOURG - LBBL",
+        "sport": "basketball",
+        "team1": {
+            "name": "Bertrange",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Amicale Steesel",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Kordall Steelers-Larochette",
+        "league": "LUXEMBOURG - LBBL",
+        "sport": "basketball",
+        "team1": {
+            "name": "Kordall Steelers",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Larochette",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Racing Luxembourg-Ettelbruck",
+        "league": "LUXEMBOURG - LBBL",
+        "sport": "basketball",
+        "team1": {
+            "name": "Racing Luxembourg",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Ettelbruck",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Grengewald Hueschtert-Walferdange",
+        "league": "LUXEMBOURG - LBBL",
+        "sport": "basketball",
+        "team1": {
+            "name": "Grengewald Hueschtert",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Walferdange",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "T71 Dudelange-Musel Pikes",
+        "league": "LUXEMBOURG - LBBL",
+        "sport": "basketball",
+        "team1": {
+            "name": "T71 Dudelange",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Musel Pikes",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Esch-Soleuvre",
+        "league": "LUXEMBOURG - LBBL",
+        "sport": "basketball",
+        "team1": {
+            "name": "Esch",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Soleuvre",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Dudelange W-Musel Pikes W",
         "league": "LUXEMBOURG - LBBL Women - First stage",
         "sport": "basketball",
         "team1": {
-            "name": "Amicale Steesel W",
+            "name": "Dudelange W",
             "logo": ""
         },
         "team2": {
-            "name": "Les Sangliers Wooltz W",
+            "name": "Musel Pikes W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Oliveirense-CA Queluz",
-        "league": "PORTUGAL - LPB",
+        "id": "Esch W-Contern W",
+        "league": "LUXEMBOURG - LBBL Women - First stage",
         "sport": "basketball",
         "team1": {
-            "name": "Oliveirense",
+            "name": "Esch W",
             "logo": ""
         },
         "team2": {
-            "name": "CA Queluz",
+            "name": "Contern W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Parma Perm-Igokea",
-        "league": "RUSSIA - WINLINE Basket Cup",
+        "id": "Sutjeska-Studentski Centar",
+        "league": "MONTENEGRO - Prva A Liga",
         "sport": "basketball",
         "team1": {
-            "name": "Parma Perm",
+            "name": "Sutjeska",
             "logo": ""
         },
         "team2": {
-            "name": "Igokea",
+            "name": "Studentski Centar",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Enisey Krasnoyarsk W-Dynamo Moscow W",
-        "league": "RUSSIA - Premier League Women",
+        "id": "Podgorica-Mornar Bar",
+        "league": "MONTENEGRO - Prva A Liga",
         "sport": "basketball",
         "team1": {
-            "name": "Enisey Krasnoyarsk W",
+            "name": "Podgorica",
             "logo": ""
         },
         "team2": {
-            "name": "Dynamo Moscow W",
+            "name": "Mornar Bar",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Novosibirsk W-UMMC Ekaterinburg W",
-        "league": "RUSSIA - Premier League Women",
+        "id": "Uitsmijters-Leiden",
+        "league": "NETHERLANDS - DBL Cup",
         "sport": "basketball",
         "team1": {
-            "name": "Novosibirsk W",
+            "name": "Uitsmijters",
             "logo": ""
         },
         "team2": {
-            "name": "UMMC Ekaterinburg W",
+            "name": "Leiden",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Neftyanik Omsk W-Nadezhda W",
-        "league": "RUSSIA - Premier League Women",
+        "id": "Crackerjacks-Biks Shots",
+        "league": "NETHERLANDS - DBL Cup",
         "sport": "basketball",
         "team1": {
-            "name": "Neftyanik Omsk W",
+            "name": "Crackerjacks",
             "logo": ""
         },
         "team2": {
-            "name": "Nadezhda W",
+            "name": "Biks Shots",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Samara W-Dynamo Kursk W",
-        "league": "RUSSIA - Premier League Women",
+        "id": "Landslake Lions-Den Helder",
+        "league": "NETHERLANDS - DBL Cup",
         "sport": "basketball",
         "team1": {
-            "name": "Samara W",
+            "name": "Landslake Lions",
             "logo": ""
         },
         "team2": {
-            "name": "Dynamo Kursk W",
+            "name": "Den Helder",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Spartak Moscow W-MBA Moscow W",
-        "league": "RUSSIA - Premier League Women",
+        "id": "U.S.-Den Bosch",
+        "league": "NETHERLANDS - DBL Cup",
         "sport": "basketball",
         "team1": {
-            "name": "Spartak Moscow W",
+            "name": "U.S.",
             "logo": ""
         },
         "team2": {
-            "name": "MBA Moscow W",
+            "name": "Den Bosch",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Ivanovo W-Vladimir W",
-        "league": "RUSSIA - Premier League Women",
+        "id": "TNT Towers-Kongsberg Miners",
+        "league": "NORWAY - BLNO",
         "sport": "basketball",
         "team1": {
-            "name": "Ivanovo W",
+            "name": "TNT Towers",
             "logo": ""
         },
         "team2": {
-            "name": "Vladimir W",
+            "name": "Kongsberg Miners",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "BC Komarno-Spisski Rytieri",
+        "id": "TNT Tropang 5G-NLEX Road Warriors",
+        "league": "PHILIPPINES - PBA Governors' Cup - Play Offs",
+        "sport": "basketball",
+        "team1": {
+            "name": "TNT Tropang 5G",
+            "logo": ""
+        },
+        "team2": {
+            "name": "NLEX Road Warriors",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Jelenia Gora W-Sosnowiec W",
+        "league": "POLAND - Basket Liga Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Jelenia Gora W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Sosnowiec W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Gorzow W-Polonia Warszawa W",
+        "league": "POLAND - Basket Liga Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Gorzow W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Polonia Warszawa W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "AZS Poznan W-Widzew Lodz W",
+        "league": "POLAND - Basket Liga Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "AZS Poznan W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Widzew Lodz W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Torun W-Wisla Krakow W",
+        "league": "POLAND - Basket Liga Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Torun W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Wisla Krakow W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Bochnia W-Basket 25 Bydgoszcz W",
+        "league": "POLAND - Basket Liga Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Bochnia W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Basket 25 Bydgoszcz W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Lublin W-Pruszkow W",
+        "league": "POLAND - Basket Liga Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Lublin W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Pruszkow W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Saratov-Enisey",
+        "league": "RUSSIA - VTB United League",
+        "sport": "basketball",
+        "team1": {
+            "name": "Saratov",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Enisey",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Unics Kazan-Samara",
+        "league": "RUSSIA - VTB United League",
+        "sport": "basketball",
+        "team1": {
+            "name": "Unics Kazan",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Samara",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "MBA Moscow-Uralmash Ekaterinburg",
+        "league": "RUSSIA - VTB United League",
+        "sport": "basketball",
+        "team1": {
+            "name": "MBA Moscow",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Uralmash Ekaterinburg",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Borac Zemun-BKK Radnicki",
+        "league": "SERBIA - First League",
+        "sport": "basketball",
+        "team1": {
+            "name": "Borac Zemun",
+            "logo": ""
+        },
+        "team2": {
+            "name": "BKK Radnicki",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Hercegovac-KK Metalac",
+        "league": "SERBIA - First League",
+        "sport": "basketball",
+        "team1": {
+            "name": "Hercegovac",
+            "logo": ""
+        },
+        "team2": {
+            "name": "KK Metalac",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Sloboda Uzice-Radnicki",
+        "league": "SERBIA - First League",
+        "sport": "basketball",
+        "team1": {
+            "name": "Sloboda Uzice",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Radnicki",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Zlatibor-Mladost Zemun",
+        "league": "SERBIA - First League",
+        "sport": "basketball",
+        "team1": {
+            "name": "Zlatibor",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Mladost Zemun",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "KK Nis-Cacak 94",
+        "league": "SERBIA - First League",
+        "sport": "basketball",
+        "team1": {
+            "name": "KK Nis",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Cacak 94",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Sloga-Vojvodina Novi Sad",
+        "league": "SERBIA - First League",
+        "sport": "basketball",
+        "team1": {
+            "name": "Sloga",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Vojvodina Novi Sad",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Trencin W-Young Angels Kosice W",
+        "league": "SLOVAKIA - Extraliga Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Trencin W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Young Angels Kosice W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "UMB Banska Bystrica W-MBK Ruzomberok W",
+        "league": "SLOVAKIA - Extraliga Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "UMB Banska Bystrica W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "MBK Ruzomberok W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Ivanka pri Dunaji W-Samorin W",
+        "league": "SLOVAKIA - Extraliga Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Ivanka pri Dunaji W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Samorin W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Slovan Bratislava W-Piestanske Cajky W",
+        "league": "SLOVAKIA - Extraliga Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Slovan Bratislava W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Piestanske Cajky W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "BA Zilina-MBK Handlova",
         "league": "SLOVAKIA - Slovakia Cup",
         "sport": "basketball",
         "team1": {
-            "name": "BC Komarno",
+            "name": "BA Zilina",
             "logo": ""
         },
         "team2": {
-            "name": "Spisski Rytieri",
+            "name": "MBK Handlova",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Sencur-KK Triglav Kranj",
+        "id": "Inter Basket-Kosice Wolves",
+        "league": "SLOVAKIA - Slovakia Cup",
+        "sport": "basketball",
+        "team1": {
+            "name": "Inter Basket",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Kosice Wolves",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Iskra Svit-BKM Lucenec",
+        "league": "SLOVAKIA - Slovakia Cup",
+        "sport": "basketball",
+        "team1": {
+            "name": "Iskra Svit",
+            "logo": ""
+        },
+        "team2": {
+            "name": "BKM Lucenec",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "KK Krka Novo mesto-Perspektiva Ilirija",
         "league": "SLOVENIA - Liga OTP banka",
         "sport": "basketball",
         "team1": {
-            "name": "Sencur",
+            "name": "KK Krka Novo mesto",
             "logo": ""
         },
         "team2": {
-            "name": "KK Triglav Kranj",
+            "name": "Perspektiva Ilirija",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Seoul Knights-Suwon KT",
+        "id": "Cinkarna Celje W-Triglav W",
+        "league": "SLOVENIA - 1. SKL Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Cinkarna Celje W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Triglav W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Ilirija W-Jezica W",
+        "league": "SLOVENIA - 1. SKL Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Ilirija W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Jezica W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "KCC Egis-Anyang JungKwanJang",
         "league": "SOUTH KOREA - KBL",
         "sport": "basketball",
         "team1": {
-            "name": "Seoul Knights",
+            "name": "KCC Egis",
             "logo": ""
         },
         "team2": {
-            "name": "Suwon KT",
+            "name": "Anyang JungKwanJang",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Sant Antoni-Alicante",
+        "id": "Woori WON W-S-Birds W",
+        "league": "SOUTH KOREA - WKBL Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Woori WON W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "S-Birds W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Palmer Basket-Gran Canaria",
         "league": "SPAIN - Copa España - Play Offs",
         "sport": "basketball",
         "team1": {
-            "name": "Sant Antoni",
+            "name": "Palmer Basket",
             "logo": ""
         },
         "team2": {
-            "name": "Alicante",
+            "name": "Gran Canaria",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "BC Lulea-Nassjo",
-        "league": "SWEDEN - Basketligan",
+        "id": "Tizona Burgos-Estudiantes",
+        "league": "SPAIN - Copa España - Play Offs",
         "sport": "basketball",
         "team1": {
-            "name": "BC Lulea",
+            "name": "Tizona Burgos",
             "logo": ""
         },
         "team2": {
-            "name": "Nassjo",
+            "name": "Estudiantes",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Boras-Sloga Uppsala",
-        "league": "SWEDEN - Basketligan",
+        "id": "CBC Valladolid-Estela",
+        "league": "SPAIN - Copa España - Play Offs",
         "sport": "basketball",
         "team1": {
-            "name": "Boras",
+            "name": "CBC Valladolid",
             "logo": ""
         },
         "team2": {
-            "name": "Sloga Uppsala",
+            "name": "Estela",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Jamtland-Uppsala",
-        "league": "SWEDEN - Basketligan",
+        "id": "Sodertalje W-Norrkoping W",
+        "league": "SWEDEN - Basketligan Women",
         "sport": "basketball",
         "team1": {
-            "name": "Jamtland",
+            "name": "Sodertalje W",
             "logo": ""
         },
         "team2": {
-            "name": "Uppsala",
+            "name": "Norrkoping W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Sodertalje-Norrkoping",
-        "league": "SWEDEN - Basketligan",
-        "sport": "basketball",
-        "team1": {
-            "name": "Sodertalje",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Norrkoping",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Lausanne Basket-SAM Massagno",
+        "id": "Lugano Tigers-Zurich",
         "league": "SWITZERLAND - SB League",
         "sport": "basketball",
         "team1": {
-            "name": "Lausanne Basket",
+            "name": "Lugano Tigers",
             "logo": ""
         },
         "team2": {
-            "name": "SAM Massagno",
+            "name": "Zurich",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Goes-Defensor",
+        "id": "Neuchatel-BBC Monthey",
+        "league": "SWITZERLAND - SB League",
+        "sport": "basketball",
+        "team1": {
+            "name": "Neuchatel",
+            "logo": ""
+        },
+        "team2": {
+            "name": "BBC Monthey",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Regio Basel-Sdent BBC Nyon",
+        "league": "SWITZERLAND - SB League",
+        "sport": "basketball",
+        "team1": {
+            "name": "Regio Basel",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Sdent BBC Nyon",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Fubon Braves-Yankey Ark",
+        "league": "TAIWAN - P. League+",
+        "sport": "basketball",
+        "team1": {
+            "name": "Fubon Braves",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Yankey Ark",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Penarol-Urunday",
         "league": "URUGUAY - Liga Uruguaya",
         "sport": "basketball",
         "team1": {
-            "name": "Goes",
+            "name": "Penarol",
             "logo": ""
         },
         "team2": {
-            "name": "Defensor",
+            "name": "Urunday",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Union Atletica-Larranaga",
-        "league": "URUGUAY - Liga Uruguaya",
-        "sport": "basketball",
-        "team1": {
-            "name": "Union Atletica",
-            "logo": ""
-        },
-        "team2": {
-            "name": "Larranaga",
-            "logo": ""
-        },
-        "kickoff_time": ""
-    },
-    {
-        "id": "Austin Toros Spurs-Texas Legends",
+        "id": "Capital City Go-Go-Greensboro Swarm",
         "league": "USA - NBA G League - Preliminary",
         "sport": "basketball",
         "team1": {
-            "name": "Austin Toros Spurs",
+            "name": "Capital City Go-Go",
             "logo": ""
         },
         "team2": {
-            "name": "Texas Legends",
+            "name": "Greensboro Swarm",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Cleveland Charge-Motor City Cruise",
+        "league": "USA - NBA G League - Preliminary",
+        "sport": "basketball",
+        "team1": {
+            "name": "Cleveland Charge",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Motor City Cruise",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Osceola Magic-Rio Grande Valley Vipers",
+        "league": "USA - NBA G League - Preliminary",
+        "sport": "basketball",
+        "team1": {
+            "name": "Osceola Magic",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Rio Grande Valley Vipers",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Wisconsin Herd-Noblesville Boom",
+        "league": "USA - NBA G League - Preliminary",
+        "sport": "basketball",
+        "team1": {
+            "name": "Wisconsin Herd",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Noblesville Boom",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Iowa Wolves-Sioux Falls Skyforce",
+        "league": "USA - NBA G League - Preliminary",
+        "sport": "basketball",
+        "team1": {
+            "name": "Iowa Wolves",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Sioux Falls Skyforce",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Laketown Squadron-Oklahoma City Blue",
+        "league": "USA - NBA G League - Preliminary",
+        "sport": "basketball",
+        "team1": {
+            "name": "Laketown Squadron",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Oklahoma City Blue",
             "logo": ""
         },
         "kickoff_time": ""
@@ -1820,365 +3262,617 @@
         "kickoff_time": ""
     },
     {
-        "id": "Rip City Remix-San Diego Clippers",
+        "id": "Valley Suns-Santa Cruz Warriors",
         "league": "USA - NBA G League - Preliminary",
         "sport": "basketball",
         "team1": {
-            "name": "Rip City Remix",
+            "name": "Valley Suns",
             "logo": ""
         },
         "team2": {
-            "name": "San Diego Clippers",
+            "name": "Santa Cruz Warriors",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Abilene Christian W-Stetson W",
+        "id": "Stockton Kings-Salt Lake City Stars",
+        "league": "USA - NBA G League - Preliminary",
+        "sport": "basketball",
+        "team1": {
+            "name": "Stockton Kings",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Salt Lake City Stars",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Bowling Green W-St. Thomas (Minn.) W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Abilene Christian W",
+            "name": "Bowling Green W",
             "logo": ""
         },
         "team2": {
-            "name": "Stetson W",
+            "name": "St. Thomas (Minn.) W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Hampton W-St. Francis (PA) W",
+        "id": "Manhattan W-Central Connecticut State W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Hampton W",
+            "name": "Manhattan W",
             "logo": ""
         },
         "team2": {
-            "name": "St. Francis (PA) W",
+            "name": "Central Connecticut State W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Lindenwood W-Missouri Baptist W",
+        "id": "Norfolk State W-Ole Miss W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Lindenwood W",
+            "name": "Norfolk State W",
             "logo": ""
         },
         "team2": {
-            "name": "Missouri Baptist W",
+            "name": "Ole Miss W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Lipscomb Bisons W-Samford Bulldogs W",
+        "id": "Northern Illinois W-UIC W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Lipscomb Bisons W",
+            "name": "Northern Illinois W",
             "logo": ""
         },
         "team2": {
-            "name": "Samford Bulldogs W",
+            "name": "UIC W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "SE Louisiana W-Alabama State W",
+        "id": "South Florida W-Longwood W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "SE Louisiana W",
+            "name": "South Florida W",
             "logo": ""
         },
         "team2": {
-            "name": "Alabama State W",
+            "name": "Longwood W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "East Texas A&M Lions W-North Texas-Dallas W",
+        "id": "Tennessee Volunteers W-Alabama A&M W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "East Texas A&M Lions W",
+            "name": "Tennessee Volunteers W",
             "logo": ""
         },
         "team2": {
-            "name": "North Texas-Dallas W",
+            "name": "Alabama A&M W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Oklahoma State W-North Texas W",
+        "id": "UAB W-Arkansas-Pine Bluff W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Oklahoma State W",
+            "name": "UAB W",
             "logo": ""
         },
         "team2": {
-            "name": "North Texas W",
+            "name": "Arkansas-Pine Bluff W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Arkansas State W-Miss. Valley St. W",
+        "id": "West Virginia W-Robert Morris W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Arkansas State W",
+            "name": "West Virginia W",
             "logo": ""
         },
         "team2": {
-            "name": "Miss. Valley St. W",
+            "name": "Robert Morris W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "UC San Diego Tritons W-Pacific W",
+        "id": "Wichita State W-Jacksonville St. W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "UC San Diego Tritons W",
+            "name": "Wichita State W",
             "logo": ""
         },
         "team2": {
-            "name": "Pacific W",
+            "name": "Jacksonville St. W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Cal State Bakersfield Roadrunners W-UTEP Miners W",
+        "id": "William & Mary W-Virginia-Lynchburg W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Cal State Bakersfield Roadrunners W",
+            "name": "William & Mary W",
             "logo": ""
         },
         "team2": {
-            "name": "UTEP Miners W",
+            "name": "Virginia-Lynchburg W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "UC Irvine Anteaters W-New Mexico State W",
+        "id": "Arkansas Razorbacks W-Central Arkansas W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "UC Irvine Anteaters W",
+            "name": "Arkansas Razorbacks W",
             "logo": ""
         },
         "team2": {
-            "name": "New Mexico State W",
+            "name": "Central Arkansas W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Clemson W-Western Carolina W",
+        "id": "Minnesota W-Mercyhurst Lakers W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Clemson W",
+            "name": "Minnesota W",
             "logo": ""
         },
         "team2": {
-            "name": "Western Carolina W",
+            "name": "Mercyhurst Lakers W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Wright State W-Canisius W",
+        "id": "North Dakota W-Mayville St W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Wright State W",
+            "name": "North Dakota W",
             "logo": ""
         },
         "team2": {
-            "name": "Canisius W",
+            "name": "Mayville St W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Monmouth W-Georgian Court University W",
+        "id": "South Dakota W-Drake W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Monmouth W",
+            "name": "South Dakota W",
             "logo": ""
         },
         "team2": {
-            "name": "Georgian Court University W",
+            "name": "Drake W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "LSU Tigers W-Stonehill Skyhawks W",
+        "id": "Texas A&M W-Tarleton W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "LSU Tigers W",
+            "name": "Texas A&M W",
             "logo": ""
         },
         "team2": {
-            "name": "Stonehill Skyhawks W",
+            "name": "Tarleton W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "BYU W-Weber State W",
+        "id": "Texas A&M-CC W-Lamar W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "BYU W",
+            "name": "Texas A&M-CC W",
             "logo": ""
         },
         "team2": {
-            "name": "Weber State W",
+            "name": "Lamar W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Colorado Buffaloes W-Utah Tech W",
+        "id": "Utah Utes W-Montana Griz W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Colorado Buffaloes W",
+            "name": "Utah Utes W",
             "logo": ""
         },
         "team2": {
-            "name": "Utah Tech W",
+            "name": "Montana Griz W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Georgia Southern W-Charleston W",
+        "id": "Portland State W-Willamette W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Georgia Southern W",
+            "name": "Portland State W",
             "logo": ""
         },
         "team2": {
-            "name": "Charleston W",
+            "name": "Willamette W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Bellarmine W-Murray State W",
+        "id": "Saint Marys Gaels W-San Francisco State W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Bellarmine W",
+            "name": "Saint Marys Gaels W",
             "logo": ""
         },
         "team2": {
-            "name": "Murray State W",
+            "name": "San Francisco State W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "La Salle W-Md.-East. Shore W",
+        "id": "Charlotte 49ers W-Winthrop W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "La Salle W",
+            "name": "Charlotte 49ers W",
             "logo": ""
         },
         "team2": {
-            "name": "Md.-East. Shore W",
+            "name": "Winthrop W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Nebraska O. W-Northern Colorado W",
+        "id": "Gardner Webb W-Tennessee Tech W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Nebraska O. W",
+            "name": "Gardner Webb W",
             "logo": ""
         },
         "team2": {
-            "name": "Northern Colorado W",
+            "name": "Tennessee Tech W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Old Dominion W-Virginia Union University W",
+        "id": "Marshall Thundering W-Appalachian State W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Old Dominion W",
+            "name": "Marshall Thundering W",
             "logo": ""
         },
         "team2": {
-            "name": "Virginia Union University W",
+            "name": "Appalachian State W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "UCF W-Florida Atlantic W",
+        "id": "South Carolina Upstate W-Kennesaw State W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "UCF W",
+            "name": "South Carolina Upstate W",
             "logo": ""
         },
         "team2": {
-            "name": "Florida Atlantic W",
+            "name": "Kennesaw State W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Xavier W-Cincinnati Bearcats W",
+        "id": "Grambling St. W-Arkansas Baptist W",
         "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Xavier W",
+            "name": "Grambling St. W",
             "logo": ""
         },
         "team2": {
-            "name": "Cincinnati Bearcats W",
+            "name": "Arkansas Baptist W",
             "logo": ""
         },
         "kickoff_time": ""
     },
     {
-        "id": "Bigua-Gimnasia",
-        "league": "WORLD - Champions League Americas",
+        "id": "Loyola Chicago W-Northwestern W",
+        "league": "USA - NCAA Women",
         "sport": "basketball",
         "team1": {
-            "name": "Bigua",
+            "name": "Loyola Chicago W",
             "logo": ""
         },
         "team2": {
-            "name": "Gimnasia",
+            "name": "Northwestern W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Texas Longhorns W-UALR W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Texas Longhorns W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "UALR W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Texas Tech W-North Florida W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Texas Tech W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "North Florida W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "West Georgia W-LaGrange Panthers W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "West Georgia W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "LaGrange Panthers W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Chattanooga Mocs W-Radford W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Chattanooga Mocs W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Radford W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Coastal Carolina W-Georgia State W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Coastal Carolina W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Georgia State W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Drexel W-Delaware Valley Aggies W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Drexel W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Delaware Valley Aggies W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Holy Cross W-Western Kentucky W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Holy Cross W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Western Kentucky W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Le Moyne Dolphins W-Syracuse W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Le Moyne Dolphins W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Syracuse W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "N. Carolina Central W-N. Carolina A&T W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "N. Carolina Central W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "N. Carolina A&T W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Oregon W-Portland W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Oregon W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Portland W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Presbyterian College W-Elon W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Presbyterian College W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Elon W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "St. John's (N.Y.) W-Dartmouth W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "St. John's (N.Y.) W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Dartmouth W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Texas State Bobcats W-UTSA Roadrunners W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Texas State Bobcats W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "UTSA Roadrunners W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "UMass W-UMass Lowell W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "UMass W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "UMass Lowell W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Wake Forest W-UNC Asheville W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Wake Forest W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "UNC Asheville W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Troy W-Louisiana Monroe W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Troy W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Louisiana Monroe W",
+            "logo": ""
+        },
+        "kickoff_time": ""
+    },
+    {
+        "id": "Ohio State W-Miami (Ohio) W",
+        "league": "USA - NCAA Women",
+        "sport": "basketball",
+        "team1": {
+            "name": "Ohio State W",
+            "logo": ""
+        },
+        "team2": {
+            "name": "Miami (Ohio) W",
             "logo": ""
         },
         "kickoff_time": ""
